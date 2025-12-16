@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe Engine | Autonomous Codebase Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="particle-canvas"></canvas>
+
+    <nav class="navbar">
+        <div class="logo">Vibe Engine</div>
+        <div class="nav-links">
+            <a href="#features">Analysis</a>
+            <a href="#architecture">Architecture</a>
+            <a href="#pricing">Enterprise</a>
+        </div>
+        <button class="cta-button small">Waitlist</button>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content-centered fade-up">
+                <div class="badge">Under Construction</div>
+                <h1>Understanding your code<br>so you don't have to.</h1>
+                <p>We read your entire codebase, map dependencies, and ensure nothing breaks when you update.</p>
+                <div class="hero-actions">
+                    <button class="cta-button">Analyze Repository</button>
+                    <button class="secondary-button">View Demo</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tilted Glass Section -->
+        <section class="tilted-showcase" id="features">
+            <div class="section-header fade-up">
+                <h2>Multi-Layered Intelligence</h2>
+            </div>
+            <div class="glass-stack-container">
+                <div class="glass-pane pane-1 fade-up">
+                    <div class="pane-content">
+                        <div class="terminal-body">
+                            <code>$ analyze --deep</code>
+                            <code>> Indexing 14,000 files...</code>
+                            <code>> Context map built in 1.4s</code>
+                            <code>> No dependencies broken.</code>
+                            <code class="success">> Ready to deploy.</code>
+                        </div>
+                        <h3>Layer 1: Codebase Context</h3>
+                        <p>Understanding your codebase as a whole.</p>
+                    </div>
+                </div>
+                <div class="glass-pane pane-2 fade-up delay-1">
+                    <div class="pane-content">
+                        <div class="terminal-body">
+                            <code>$ graph --deep</code>
+                            <code>> Indexing 14,000 variables...</code>
+                            <code>> Variable flow detected.</code>
+                            <code class="failure">> 3 minor issues</code>
+                        </div>
+                        <h3>Layer 2: Semantic Graph</h3>
+                        <p>Understanding variable flow across files.</p>
+                    </div>
+                </div>
+                <div class="glass-pane pane-3 fade-up delay-2">
+                    <div class="pane-content">
+                        <div class="terminal-body">
+                            <code>$ idk man what else to write --deep</code>
+                            <code>> Indexing 14,000 variables...</code>
+                            <code>> Variable flow detected.</code>
+                            <code class="failure">> 3 minor issues</code>
+                        </div>
+                        <h3>Layer 3: Test Cases</h3>
+                        <p>Rigurous testing before deployment.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Built for Scale Section with Scroll Reveal Cards -->
+        <section class="scrolling-content" id="architecture">
+            <div class="section-header fade-up">
+                <h2>Built for Scale</h2>
+            </div>
+
+            <div class="scroll-feature-grid">
+                <div class="scroll-reveal feature-glass-card">
+                    <div class="image-container">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.MmrM2-q-VTRV6WXjzAXuJgAAAA?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+                            alt="Dependency Mapping">
+                    </div>
+                    <h3>Deep Dependency Mapping</h3>
+                    <p>We trace every import, export, and side effect across your entire codebase in seconds.</p>
+                </div>
+
+                <div class="scroll-reveal feature-glass-card delay-1">
+                    <div class="image-container">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.MmrM2-q-VTRV6WXjzAXuJgAAAA?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+                            alt="Dependency Mapping">
+                    </div>
+                    <h3>Automated Conflict Resolution</h3>
+                    <p>When updates collide, Vibe Engine suggests the safest merge path automatically.</p>
+                </div>
+
+                <div class="scroll-reveal feature-glass-card delay-2">
+                    <div class="image-container">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.MmrM2-q-VTRV6WXjzAXuJgAAAA?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+                            alt="Dependency Mapping">
+                    </div>
+                    <h3>Security Audit on Upgrade</h3>
+                    <p>Every dependency bump is scanned for known CVEs before you even merge.</p>
+                </div>
+
+                <div class="scroll-reveal feature-glass-card delay-3">
+                    <div class="image-container">
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.53HN64J4pw0QfeDnvL9vEgHaDl?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+                            alt="Dependency Mapping">
+                    </div>
+                    <h3>CI/CD Integration</h3>
+                    <p>Plug directly into GitHub Actions, GitLab CI, or Jenkins with one config file.</p>
+                </div>
+            </div>
+
+            <div class="terminal-section fade-up">
+                <div class="code-terminal">
+                    <div class="terminal-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="terminal-body">
+                        <code>$ vibe analyze --deep</code>
+                        <code>> Indexing 14,000 files...</code>
+                        <code>> Graph built in 1.4s</code>
+                        <code>> No cycles detected.</code>
+                        <code class="success">> Ready to deploy.</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-it-works" id="how-it-works">
+            <div class="section-header fade-up">
+                <h2>How it works</h2>
+            </div>
+            <div class="steps-container">
+                <div class="step fade-up">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Connect your repo</h3>
+                        <p>We index your codebase to build a semantic graph of every function and dependency.</p>
+                    </div>
+                </div>
+                <div class="step fade-up delay-1">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Simulate updates</h3>
+                        <p>When a new package version drops, we simulate the upgrade in a sandbox.</p>
+                    </div>
+                </div>
+                <div class="step fade-up delay-2">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Review & Merge</h3>
+                        <p>Get a detailed report of breaking changes. Merge with confidence.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Vibe Engine. By Austin, Victor, Daniel, and Namish</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
